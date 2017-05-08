@@ -1,0 +1,7 @@
+# Chatbot using BiDAF #
+
+## References ##
+1. Stanford SQuAD data set. https://rajpurkar.github.io/SQuAD-explorer/
+1. Original SQuAD paper. http://arxiv.org/abs/1606.05250
+1. The bidaf paper. https://arxiv.org/abs/1611.01603
+1. The reference implementation. https://github.com/allenai/bi-att-flow
